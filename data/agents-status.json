@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "updatedAt": "2026-11-28T21:43:16.508Z",
+  "updatedAt": "2026-11-28T23:50:18.959Z",
   "agents": {
     "health-monitor": {
       "lastRun": "2026-11-28T16:27:43.419Z",
@@ -10,7 +10,7 @@
       "agentPrompt": "health OK"
     },
     "data-flow": {
-      "lastRun": "2026-11-28T17:14:36.641Z",
+      "lastRun": "2026-11-28T23:50:18.959Z",
       "ok": true,
       "healthy": true,
       "streams": 25,
