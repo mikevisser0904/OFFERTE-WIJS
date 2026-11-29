@@ -1,16 +1,16 @@
 {
   "versie": 1,
-  "updatedAt": "2026-11-29T21:43:26.832Z",
+  "updatedAt": "2026-11-29T22:19:30.277Z",
   "agents": {
     "health-monitor": {
-      "lastRun": "2026-11-29T12:44:30.556Z",
+      "lastRun": "2026-11-29T22:19:29.275Z",
       "ok": true,
       "healthy": true,
-      "avgResponseMs": 134,
+      "avgResponseMs": 94,
       "agentPrompt": "health OK"
     },
     "data-flow": {
-      "lastRun": "2026-11-29T17:02:45.446Z",
+      "lastRun": "2026-11-29T22:19:29.326Z",
       "ok": true,
       "healthy": true,
       "streams": 25,
@@ -20,33 +20,33 @@
       "grokPrompt": "data-flow OK — alle streams gesynchroniseerd"
     },
     "maarten-sync": {
-      "lastRun": "2026-11-29T12:44:30.968Z",
+      "lastRun": "2026-11-29T22:19:29.577Z",
       "ok": true,
       "pending": 0,
       "agentPrompt": "maarten-sync OK, geen nieuwe pending"
     },
     "maarten-bouw": {
-      "lastRun": "2026-11-29T12:44:30.993Z",
+      "lastRun": "2026-11-29T22:19:29.610Z",
       "ok": true,
       "pending": 0,
       "eerstePending": null,
       "agentPrompt": "maarten-bouw: geen pending — focus verkopen (outreach agent)"
     },
     "optimizer": {
-      "lastRun": "2026-11-29T21:43:26.538Z",
+      "lastRun": "2026-11-29T22:19:29.951Z",
       "applyMode": true,
       "grokPrompt": "optimizer: metrics bijgewerkt — manager check",
-      "safeDone": 4,
+      "safeDone": 3,
       "wachtrijPending": 2
     },
     "manager": {
-      "lastRun": "2026-11-29T21:43:26.832Z",
+      "lastRun": "2026-11-29T22:19:30.078Z",
       "fase": "verkopen",
       "grokPrompt": "Mike moet vandaag geld — /actie/ VandaagGeldPanel, geen VakScan",
       "mikeActie": "NU: /actie/ — 5 WhatsApps (warm netwerk). Teller 5/5 = dagdoel."
     },
     "outbound-auto": {
-      "lastRun": "2026-11-29T12:44:31.496Z",
+      "lastRun": "2026-11-29T22:19:30.155Z",
       "ok": true,
       "live": true,
       "verzonden": 0,
@@ -54,7 +54,7 @@
       "grokPrompt": "outbound-auto: 0 mails/contacten — check reacties in monitor"
     },
     "verkoop-effectiviteit": {
-      "lastRun": "2026-11-29T12:44:31.668Z",
+      "lastRun": "2026-11-29T22:19:30.277Z",
       "ok": true,
       "totaalScore": 75,
       "agentPrompt": "Verkoop-effectiviteit 75% · 17 bewijs · 0 contacten deze week",
@@ -110,7 +110,7 @@
     }
   },
   "manager": {
-    "updatedAt": "2026-11-29T21:43:26.832Z",
+    "updatedAt": "2026-11-29T22:19:30.078Z",
     "agent": "manager",
     "fase": "verkopen",
     "faseLabel": "Vandaag geld — warm netwerk",
@@ -134,8 +134,8 @@
         "id": "optimizer",
         "naam": "Optimizer",
         "status": "ok",
-        "detail": "Grok-wachtrij 2 · laatste fixes 4",
-        "lastRun": "2026-11-29T21:43:26.538Z"
+        "detail": "Grok-wachtrij 2 · laatste fixes 3",
+        "lastRun": "2026-11-29T22:19:29.951Z"
       },
       {
         "id": "auto-verify",
@@ -149,28 +149,28 @@
         "naam": "Data-flow",
         "status": "ok",
         "detail": "25 streams OK · queue 0 pending · 35 lekken",
-        "lastRun": "2026-11-29T17:02:45.446Z"
+        "lastRun": "2026-11-29T22:19:29.326Z"
       },
       {
         "id": "health-monitor",
         "naam": "Health Monitor",
         "status": "ok",
-        "detail": "OK 189ms",
-        "lastRun": "2026-11-29T12:44:30.556Z"
+        "detail": "OK 94ms",
+        "lastRun": "2026-11-29T22:19:29.275Z"
       },
       {
         "id": "maarten-sync",
         "naam": "Maarten Sync",
         "status": "ok",
         "detail": "maarten-sync OK, geen nieuwe pending",
-        "lastRun": "2026-11-29T12:44:30.968Z"
+        "lastRun": "2026-11-29T22:19:29.577Z"
       },
       {
         "id": "maarten-bouw",
         "naam": "Maarten Bouw",
         "status": "ok",
         "detail": "0 pending",
-        "lastRun": "2026-11-29T12:44:30.993Z"
+        "lastRun": "2026-11-29T22:19:29.610Z"
       },
       {
         "id": "lead-hunter",
