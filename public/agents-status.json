@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "updatedAt": "2026-11-29T12:44:31.668Z",
+  "updatedAt": "2026-11-29T13:17:44.733Z",
   "agents": {
     "health-monitor": {
       "lastRun": "2026-11-29T12:44:30.556Z",
@@ -33,14 +33,14 @@
       "agentPrompt": "maarten-bouw: geen pending — focus verkopen (outreach agent)"
     },
     "optimizer": {
-      "lastRun": "2026-11-29T12:44:31.273Z",
+      "lastRun": "2026-11-29T13:17:44.344Z",
       "applyMode": true,
       "grokPrompt": "optimizer: metrics bijgewerkt — manager check",
-      "safeDone": 3,
+      "safeDone": 4,
       "wachtrijPending": 2
     },
     "manager": {
-      "lastRun": "2026-11-29T12:44:31.439Z",
+      "lastRun": "2026-11-29T13:17:44.733Z",
       "fase": "verkopen",
       "grokPrompt": "Mike moet vandaag geld — /actie/ VandaagGeldPanel, geen VakScan",
       "mikeActie": "NU: /actie/ — 5 WhatsApps (warm netwerk). Teller 5/5 = dagdoel."
@@ -61,7 +61,7 @@
       "grokPrompt": "test effectiviteit: score 75/100 — Geen contacten in KPI — stuur 5 WhatsApps via /actie/ en log in /monitor/"
     },
     "verkoop-bewijs": {
-      "lastRun": "2026-11-29T01:42:51.666Z",
+      "lastRun": "2026-11-29T13:17:43.781Z",
       "ok": true,
       "contactenVandaag": 12,
       "metBewijs": 17,
@@ -82,7 +82,7 @@
       "grokPrompt": "auto-verify: 26 lek(ken) bevestigd — Mike belt met bewijs-URL op /dashboard/"
     },
     "outreach": {
-      "lastRun": "2026-11-28T21:43:15.787Z",
+      "lastRun": "2026-11-29T13:17:43.794Z",
       "ok": true,
       "contactenVandaag": 15,
       "lekkenEerst": 3,
@@ -90,7 +90,7 @@
       "top3": [
         "Textilia: Live bewijs: phpMyAdmin HTTP 200",
         "Bos Elektrotechniek: Live bewijs: phpMyAdmin HTTP 200",
-        "Rioolservice P. van Adrichem: Live bewijs: phpMyAdmin HTTP 200"
+        "Rioolservice P. van Adrichem: Live bewijs: Onbekend paneel HTTP 200"
       ]
     },
     "klanten-lek": {
@@ -110,7 +110,7 @@
     }
   },
   "manager": {
-    "updatedAt": "2026-11-29T12:44:31.439Z",
+    "updatedAt": "2026-11-29T13:17:44.733Z",
     "agent": "manager",
     "fase": "verkopen",
     "faseLabel": "Vandaag geld — warm netwerk",
@@ -134,8 +134,8 @@
         "id": "optimizer",
         "naam": "Optimizer",
         "status": "ok",
-        "detail": "Grok-wachtrij 2 · laatste fixes 3",
-        "lastRun": "2026-11-29T12:44:31.273Z"
+        "detail": "Grok-wachtrij 2 · laatste fixes 4",
+        "lastRun": "2026-11-29T13:17:44.344Z"
       },
       {
         "id": "auto-verify",
@@ -155,7 +155,7 @@
         "id": "health-monitor",
         "naam": "Health Monitor",
         "status": "ok",
-        "detail": "OK 134ms",
+        "detail": "OK 205ms",
         "lastRun": "2026-11-29T12:44:30.556Z"
       },
       {
@@ -212,28 +212,28 @@
         "naam": "Verkoop-effectiviteit",
         "status": "ok",
         "detail": "Verkoop-effectiviteit 75% · 17 bewijs · 0 contacten deze week",
-        "lastRun": "2026-11-29T00:52:16.974Z"
+        "lastRun": "2026-11-29T12:44:31.668Z"
       },
       {
         "id": "verkoop-bewijs",
         "naam": "Verkoop-bewijs",
         "status": "ok",
         "detail": "12 met live bewijs",
-        "lastRun": "2026-11-29T01:42:51.666Z"
+        "lastRun": "2026-11-29T13:17:43.781Z"
       },
       {
         "id": "outbound-auto",
         "naam": "Outbound auto",
         "status": "ok",
         "detail": "Outbound LIVE: 0 verzonden · 5 verwerkt",
-        "lastRun": "2026-11-29T00:52:16.767Z"
+        "lastRun": "2026-11-29T12:44:31.496Z"
       },
       {
         "id": "outreach",
         "naam": "Outreach",
         "status": "ok",
         "detail": "15 contacten",
-        "lastRun": "2026-11-28T21:43:15.787Z"
+        "lastRun": "2026-11-29T13:17:43.794Z"
       },
       {
         "id": "seo",
