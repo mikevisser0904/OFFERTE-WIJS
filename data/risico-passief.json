@@ -1,12 +1,45 @@
 {
-  "updatedAt": "2026-11-29T13:49:05.709Z",
+  "updatedAt": "2026-11-29T22:56:23.341Z",
   "uitleg": "Passief alleen. Inlogscherm op internet = risico zichtbaar zonder jouw wachtwoord. Geen brute force.",
   "samenvatting": {
     "gecontroleerd": 42,
     "kritiek": 0,
-    "hoog": 22
+    "hoog": 35
   },
   "resultaten": [
+    {
+      "url": "https://klompelektrotechniek.nl/phpmyadmin/",
+      "bedrijf": "Klomp Elektrotechniek",
+      "plaats": "Barneveld",
+      "klantUrl": "https://klompelektrotechniek.nl/",
+      "http": 200,
+      "niveau": "hoog",
+      "reden": "Database-inlog staat open op internet — bots kunnen wachtwoorden proberen",
+      "actie": "Website Veilig €299 — VPN/IP-beperking + sterke wachtwoorden",
+      "titel": "phpMyAdmin"
+    },
+    {
+      "url": "https://klompelektrotechniek.nl/phpMyAdmin/",
+      "bedrijf": "Klomp Elektrotechniek",
+      "plaats": "Barneveld",
+      "klantUrl": "https://klompelektrotechniek.nl/",
+      "http": 200,
+      "niveau": "hoog",
+      "reden": "Database-inlog staat open op internet — bots kunnen wachtwoorden proberen",
+      "actie": "Website Veilig €299 — VPN/IP-beperking + sterke wachtwoorden",
+      "titel": "phpMyAdmin"
+    },
+    {
+      "url": "https://klompelektrotechniek.nl/phpmyadmin/index.php",
+      "bedrijf": "Klomp Elektrotechniek",
+      "plaats": "Barneveld",
+      "klantUrl": "https://klompelektrotechniek.nl/",
+      "http": 200,
+      "niveau": "hoog",
+      "reden": "Database-inlog staat open op internet — bots kunnen wachtwoorden proberen",
+      "actie": "Website Veilig €299 — VPN/IP-beperking + sterke wachtwoorden",
+      "titel": "phpMyAdmin"
+    },
     {
       "url": "https://s250.webhostingserver.nl/phpMyAdmin/",
       "bedrijf": "H. Willemse Elektrotechniek B.V.",
@@ -206,6 +239,116 @@
       "titel": "phpMyAdmin"
     },
     {
+      "url": "https://justinroofs.nl/phpmyadmin/",
+      "bedrijf": "Just-In Roofs",
+      "plaats": "Vlaardingen",
+      "klantUrl": "https://justinroofs.nl/",
+      "http": 200,
+      "niveau": "hoog",
+      "reden": "Database-inlog staat open op internet — bots kunnen wachtwoorden proberen",
+      "actie": "Website Veilig €299 — VPN/IP-beperking + sterke wachtwoorden",
+      "titel": "phpMyAdmin"
+    },
+    {
+      "url": "https://justinroofs.nl/phpMyAdmin/",
+      "bedrijf": "Just-In Roofs",
+      "plaats": "Vlaardingen",
+      "klantUrl": "https://justinroofs.nl/",
+      "http": 200,
+      "niveau": "hoog",
+      "reden": "Database-inlog staat open op internet — bots kunnen wachtwoorden proberen",
+      "actie": "Website Veilig €299 — VPN/IP-beperking + sterke wachtwoorden",
+      "titel": "phpMyAdmin"
+    },
+    {
+      "url": "https://justinroofs.nl/phpmyadmin/index.php",
+      "bedrijf": "Just-In Roofs",
+      "plaats": "Vlaardingen",
+      "klantUrl": "https://justinroofs.nl/",
+      "http": 200,
+      "niveau": "hoog",
+      "reden": "Database-inlog staat open op internet — bots kunnen wachtwoorden proberen",
+      "actie": "Website Veilig €299 — VPN/IP-beperking + sterke wachtwoorden",
+      "titel": "phpMyAdmin"
+    },
+    {
+      "url": "https://rioolontstoppingsbedrijf-denhaag.nl/phpmyadmin/",
+      "bedrijf": "Riool Ontstoppen Den Haag Ontstoppingsbedrijf PROF",
+      "plaats": "'s-Gravenhage",
+      "klantUrl": "https://rioolontstoppingsbedrijf-denhaag.nl/",
+      "http": 200,
+      "niveau": "hoog",
+      "reden": "Database-inlog staat open op internet — bots kunnen wachtwoorden proberen",
+      "actie": "Website Veilig €299 — VPN/IP-beperking + sterke wachtwoorden",
+      "titel": "phpMyAdmin"
+    },
+    {
+      "url": "https://rioolontstoppingsbedrijf-denhaag.nl/phpMyAdmin/",
+      "bedrijf": "Riool Ontstoppen Den Haag Ontstoppingsbedrijf PROF",
+      "plaats": "'s-Gravenhage",
+      "klantUrl": "https://rioolontstoppingsbedrijf-denhaag.nl/",
+      "http": 200,
+      "niveau": "hoog",
+      "reden": "Database-inlog staat open op internet — bots kunnen wachtwoorden proberen",
+      "actie": "Website Veilig €299 — VPN/IP-beperking + sterke wachtwoorden",
+      "titel": "phpMyAdmin"
+    },
+    {
+      "url": "https://rioolontstoppingsbedrijf-denhaag.nl/phpmyadmin/index.php",
+      "bedrijf": "Riool Ontstoppen Den Haag Ontstoppingsbedrijf PROF",
+      "plaats": "'s-Gravenhage",
+      "klantUrl": "https://rioolontstoppingsbedrijf-denhaag.nl/",
+      "http": 200,
+      "niveau": "hoog",
+      "reden": "Database-inlog staat open op internet — bots kunnen wachtwoorden proberen",
+      "actie": "Website Veilig €299 — VPN/IP-beperking + sterke wachtwoorden",
+      "titel": "phpMyAdmin"
+    },
+    {
+      "url": "https://rioolservice-pvanadrichem.nl/phpMyAdmin/",
+      "bedrijf": "Rioolservice P. van Adrichem",
+      "plaats": "Moordrecht",
+      "klantUrl": "https://rioolservice-pvanadrichem.nl/",
+      "http": 200,
+      "niveau": "hoog",
+      "reden": "Database-inlog staat open op internet — bots kunnen wachtwoorden proberen",
+      "actie": "Website Veilig €299 — VPN/IP-beperking + sterke wachtwoorden",
+      "titel": "phpMyAdmin"
+    },
+    {
+      "url": "https://pannendekkers-amersfoort.nl/phpmyadmin/",
+      "bedrijf": "Brands Dak Onderhoud",
+      "plaats": "Amersfoort",
+      "klantUrl": "https://pannendekkers-amersfoort.nl/",
+      "http": 200,
+      "niveau": "hoog",
+      "reden": "Database-inlog staat open op internet — bots kunnen wachtwoorden proberen",
+      "actie": "Website Veilig €299 — VPN/IP-beperking + sterke wachtwoorden",
+      "titel": "phpMyAdmin"
+    },
+    {
+      "url": "https://pannendekkers-amersfoort.nl/phpMyAdmin/",
+      "bedrijf": "Brands Dak Onderhoud",
+      "plaats": "Amersfoort",
+      "klantUrl": "https://pannendekkers-amersfoort.nl/",
+      "http": 200,
+      "niveau": "hoog",
+      "reden": "Database-inlog staat open op internet — bots kunnen wachtwoorden proberen",
+      "actie": "Website Veilig €299 — VPN/IP-beperking + sterke wachtwoorden",
+      "titel": "phpMyAdmin"
+    },
+    {
+      "url": "https://pannendekkers-amersfoort.nl/phpmyadmin/index.php",
+      "bedrijf": "Brands Dak Onderhoud",
+      "plaats": "Amersfoort",
+      "klantUrl": "https://pannendekkers-amersfoort.nl/",
+      "http": 200,
+      "niveau": "hoog",
+      "reden": "Database-inlog staat open op internet — bots kunnen wachtwoorden proberen",
+      "actie": "Website Veilig €299 — VPN/IP-beperking + sterke wachtwoorden",
+      "titel": "phpMyAdmin"
+    },
+    {
       "url": "https://s205.webhostingserver.nl/phpMyAdmin/",
       "bedrijf": "Amer Houttechniek",
       "plaats": "Amersfoort",
@@ -239,51 +382,15 @@
       "titel": "phpMyAdmin"
     },
     {
-      "url": "https://s246.webhostingserver.nl/phpMyAdmin/index.php",
-      "bedrijf": "Reinaerde Remake Meubel",
-      "plaats": "Utrecht",
-      "klantUrl": "https://www.reinaerde.nl/zorg/remakemeubel",
+      "url": "https://web3.hostingcp.eu/phpMyAdmin/",
+      "bedrijf": "Klomp Elektrotechniek",
+      "plaats": "Barneveld",
+      "klantUrl": "https://klompelektrotechniek.nl",
       "http": 200,
       "niveau": "hoog",
       "reden": "Database-inlog staat open op internet — bots kunnen wachtwoorden proberen",
       "actie": "Website Veilig €299 — VPN/IP-beperking + sterke wachtwoorden",
       "titel": "phpMyAdmin"
-    },
-    {
-      "url": "https://klompelektrotechniek.nl/phpmyadmin/",
-      "bedrijf": "Klomp Elektrotechniek",
-      "plaats": "Barneveld",
-      "klantUrl": "https://klompelektrotechniek.nl/",
-      "http": 200,
-      "niveau": "onduidelijk",
-      "reden": "Geen bevestigd panel"
-    },
-    {
-      "url": "https://klompelektrotechniek.nl/phpMyAdmin/",
-      "bedrijf": "Klomp Elektrotechniek",
-      "plaats": "Barneveld",
-      "klantUrl": "https://klompelektrotechniek.nl/",
-      "http": 200,
-      "niveau": "onduidelijk",
-      "reden": "Geen bevestigd panel"
-    },
-    {
-      "url": "https://klompelektrotechniek.nl/phpmyadmin/index.php",
-      "bedrijf": "Klomp Elektrotechniek",
-      "plaats": "Barneveld",
-      "klantUrl": "https://klompelektrotechniek.nl/",
-      "http": 200,
-      "niveau": "onduidelijk",
-      "reden": "Geen bevestigd panel"
-    },
-    {
-      "url": "https://rioolservice-pvanadrichem.nl/phpMyAdmin/",
-      "bedrijf": "Rioolservice P. van Adrichem",
-      "plaats": "Moordrecht",
-      "klantUrl": "https://rioolservice-pvanadrichem.nl/",
-      "http": 200,
-      "niveau": "onduidelijk",
-      "reden": "Geen bevestigd panel"
     },
     {
       "url": "https://www.ejvandermeer.nl/phpmyadmin/",
@@ -304,15 +411,6 @@
       "reden": "Geen bevestigd panel"
     },
     {
-      "url": "https://web3.hostingcp.eu/phpMyAdmin/",
-      "bedrijf": "Klomp Elektrotechniek",
-      "plaats": "Barneveld",
-      "klantUrl": "https://klompelektrotechniek.nl",
-      "http": 200,
-      "niveau": "onduidelijk",
-      "reden": "Geen bevestigd panel"
-    },
-    {
       "url": "https://chargecars.nl/phpMyAdmin/",
       "bedrijf": "ChargeCars",
       "plaats": "Nijkerk",
@@ -320,78 +418,6 @@
       "http": 404,
       "niveau": "geen",
       "reden": "Geen phpMyAdmin (site/404)"
-    },
-    {
-      "url": "https://justinroofs.nl/phpmyadmin/",
-      "bedrijf": "Just-In Roofs",
-      "plaats": "Vlaardingen",
-      "klantUrl": "https://justinroofs.nl/",
-      "niveau": "fout",
-      "reden": "TypeError: fetch failed"
-    },
-    {
-      "url": "https://justinroofs.nl/phpMyAdmin/",
-      "bedrijf": "Just-In Roofs",
-      "plaats": "Vlaardingen",
-      "klantUrl": "https://justinroofs.nl/",
-      "niveau": "fout",
-      "reden": "TypeError: fetch failed"
-    },
-    {
-      "url": "https://justinroofs.nl/phpmyadmin/index.php",
-      "bedrijf": "Just-In Roofs",
-      "plaats": "Vlaardingen",
-      "klantUrl": "https://justinroofs.nl/",
-      "niveau": "fout",
-      "reden": "TypeError: fetch failed"
-    },
-    {
-      "url": "https://rioolontstoppingsbedrijf-denhaag.nl/phpmyadmin/",
-      "bedrijf": "Riool Ontstoppen Den Haag Ontstoppingsbedrijf PROF",
-      "plaats": "'s-Gravenhage",
-      "klantUrl": "https://rioolontstoppingsbedrijf-denhaag.nl/",
-      "niveau": "fout",
-      "reden": "TypeError: fetch failed"
-    },
-    {
-      "url": "https://rioolontstoppingsbedrijf-denhaag.nl/phpMyAdmin/",
-      "bedrijf": "Riool Ontstoppen Den Haag Ontstoppingsbedrijf PROF",
-      "plaats": "'s-Gravenhage",
-      "klantUrl": "https://rioolontstoppingsbedrijf-denhaag.nl/",
-      "niveau": "fout",
-      "reden": "TypeError: fetch failed"
-    },
-    {
-      "url": "https://rioolontstoppingsbedrijf-denhaag.nl/phpmyadmin/index.php",
-      "bedrijf": "Riool Ontstoppen Den Haag Ontstoppingsbedrijf PROF",
-      "plaats": "'s-Gravenhage",
-      "klantUrl": "https://rioolontstoppingsbedrijf-denhaag.nl/",
-      "niveau": "fout",
-      "reden": "TypeError: fetch failed"
-    },
-    {
-      "url": "https://pannendekkers-amersfoort.nl/phpmyadmin/",
-      "bedrijf": "Brands Dak Onderhoud",
-      "plaats": "Amersfoort",
-      "klantUrl": "https://pannendekkers-amersfoort.nl/",
-      "niveau": "fout",
-      "reden": "TypeError: fetch failed"
-    },
-    {
-      "url": "https://pannendekkers-amersfoort.nl/phpMyAdmin/",
-      "bedrijf": "Brands Dak Onderhoud",
-      "plaats": "Amersfoort",
-      "klantUrl": "https://pannendekkers-amersfoort.nl/",
-      "niveau": "fout",
-      "reden": "TypeError: fetch failed"
-    },
-    {
-      "url": "https://pannendekkers-amersfoort.nl/phpmyadmin/index.php",
-      "bedrijf": "Brands Dak Onderhoud",
-      "plaats": "Amersfoort",
-      "klantUrl": "https://pannendekkers-amersfoort.nl/",
-      "niveau": "fout",
-      "reden": "TypeError: fetch failed"
     },
     {
       "url": "https://nuoveni.nl/phpmyadmin/",
@@ -414,6 +440,14 @@
       "bedrijf": "Nuoveni",
       "plaats": "Voorburg",
       "klantUrl": "https://nuoveni.nl/",
+      "niveau": "fout",
+      "reden": "TypeError: fetch failed"
+    },
+    {
+      "url": "https://s246.webhostingserver.nl/phpMyAdmin/index.php",
+      "bedrijf": "Reinaerde Remake Meubel",
+      "plaats": "Utrecht",
+      "klantUrl": "https://www.reinaerde.nl/zorg/remakemeubel",
       "niveau": "fout",
       "reden": "TypeError: fetch failed"
     }
