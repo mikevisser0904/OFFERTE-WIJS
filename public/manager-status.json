@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T00:52:16.687Z",
+  "updatedAt": "2026-11-29T01:30:16.495Z",
   "agent": "manager",
   "fase": "verkopen",
   "faseLabel": "Vandaag geld — warm netwerk",
@@ -44,7 +44,7 @@
       "id": "health-monitor",
       "naam": "Health Monitor",
       "status": "ok",
-      "detail": "OK 223ms",
+      "detail": "OK 148ms",
       "lastRun": "2026-11-29T00:52:15.706Z"
     },
     {
@@ -101,7 +101,7 @@
       "naam": "Verkoop-effectiviteit",
       "status": "ok",
       "detail": "Verkoop-effectiviteit 75% · 17 bewijs · 0 contacten deze week",
-      "lastRun": "2026-11-28T16:27:44.767Z"
+      "lastRun": "2026-11-29T00:52:16.974Z"
     },
     {
       "id": "verkoop-bewijs",
@@ -115,7 +115,7 @@
       "naam": "Outbound auto",
       "status": "ok",
       "detail": "Outbound LIVE: 0 verzonden · 5 verwerkt",
-      "lastRun": "2026-11-28T16:27:44.486Z"
+      "lastRun": "2026-11-29T00:52:16.767Z"
     },
     {
       "id": "outreach",
