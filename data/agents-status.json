@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "updatedAt": "2026-11-30T19:05:29.818Z",
+  "updatedAt": "2026-11-30T19:59:02.262Z",
   "agents": {
     "health-monitor": {
       "lastRun": "2026-11-30T04:48:13.938Z",
@@ -46,18 +46,18 @@
       "mikeActie": "NU: /actie/ — 5 WhatsApps (warm netwerk). Teller 5/5 = dagdoel."
     },
     "outbound-auto": {
-      "lastRun": "2026-11-30T04:48:14.786Z",
+      "lastRun": "2026-11-30T19:59:02.002Z",
       "ok": true,
       "live": true,
       "verzonden": 0,
-      "agentPrompt": "Outbound LIVE: 0 verzonden · 5 verwerkt",
+      "agentPrompt": "Outbound LIVE: 0 verzonden · 3 verwerkt",
       "grokPrompt": "outbound-auto: 0 mails/contacten — check reacties in monitor"
     },
     "verkoop-effectiviteit": {
-      "lastRun": "2026-11-30T04:48:14.956Z",
+      "lastRun": "2026-11-30T19:59:02.262Z",
       "ok": true,
       "totaalScore": 75,
-      "agentPrompt": "Verkoop-effectiviteit 75% · 17 bewijs · 0 contacten deze week",
+      "agentPrompt": "Verkoop-effectiviteit 75% · 16 bewijs · 0 contacten deze week",
       "grokPrompt": "test effectiviteit: score 75/100 — Geen contacten in KPI — stuur 5 WhatsApps via /actie/ en log in /monitor/"
     },
     "verkoop-bewijs": {
