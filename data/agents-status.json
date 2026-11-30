@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "updatedAt": "2026-11-30T15:17:36.340Z",
+  "updatedAt": "2026-11-30T16:47:06.086Z",
   "agents": {
     "health-monitor": {
       "lastRun": "2026-11-30T04:48:13.938Z",
@@ -10,7 +10,7 @@
       "agentPrompt": "health OK"
     },
     "data-flow": {
-      "lastRun": "2026-11-30T11:59:13.113Z",
+      "lastRun": "2026-11-30T16:46:44.181Z",
       "ok": true,
       "healthy": true,
       "streams": 25,
@@ -61,16 +61,16 @@
       "grokPrompt": "test effectiviteit: score 75/100 — Geen contacten in KPI — stuur 5 WhatsApps via /actie/ en log in /monitor/"
     },
     "verkoop-bewijs": {
-      "lastRun": "2026-11-30T15:17:35.664Z",
+      "lastRun": "2026-11-30T16:47:06.069Z",
       "ok": true,
       "contactenVandaag": 12,
-      "metBewijs": 17,
+      "metBewijs": 16,
       "agentPrompt": "Verkoop-bewijs: 12 klanten met live bewijs — start Textilia (HTTP 200) · /dashboard/ + /agents/",
       "grokPrompt": "agent verkoop-bewijs — Textilia: controle https://s225.webhostingserver.nl/phpMyAdmin/ · rapport 2bf236f50a7b. Mike belt met BEWIJS-blok, geen inbraak-claims.",
       "top3": [
         "Textilia · https://s225.webhostingserver.nl/phpMyAdmin/",
-        "Bos Elektrotechniek · https://www.boselektrotechniek.nl/phpMyAdmin/",
-        "Rioolservice P. van Adrichem · https://rioolservice-pvanadrichem.nl/phpMyAdmin/"
+        "Rioolservice P. van Adrichem · https://rioolservice-pvanadrichem.nl/phpMyAdmin/",
+        "H. Willemse Elektrotechniek B.V. · https://s250.webhostingserver.nl/phpMyAdmin/"
       ]
     },
     "auto-verify": {
@@ -82,19 +82,19 @@
       "grokPrompt": "auto-verify: 29 lek(ken) bevestigd — Mike belt met bewijs-URL op /dashboard/"
     },
     "outreach": {
-      "lastRun": "2026-11-30T15:17:35.679Z",
+      "lastRun": "2026-11-30T16:47:06.086Z",
       "ok": true,
       "contactenVandaag": 15,
       "lekkenEerst": 3,
       "agentPrompt": "Outreach: 15 contacten klaar op /agents/ — begin met Textilia (Live bewijs: phpMyAdmin HTTP 200)",
       "top3": [
         "Textilia: Live bewijs: phpMyAdmin HTTP 200",
-        "Bos Elektrotechniek: Live bewijs: phpMyAdmin HTTP 200",
-        "Rioolservice P. van Adrichem: Live bewijs: phpMyAdmin HTTP 200"
+        "Rioolservice P. van Adrichem: Live bewijs: phpMyAdmin HTTP 200",
+        "H. Willemse Elektrotechniek B.V.: Live bewijs: phpMyAdmin HTTP 200"
       ]
     },
     "klanten-lek": {
-      "lastRun": "2026-11-23T15:52:12.998Z",
+      "lastRun": "2026-11-30T16:46:44.017Z",
       "ok": true,
       "gescand": 60,
       "metLek": 21,
