@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T09:03:14.506Z",
+  "updatedAt": "2026-12-01T03:13:09.475Z",
   "agent": "auto-verify",
   "summary": {
     "leakHits": 35,
@@ -34,9 +34,9 @@
       "status": "verified"
     },
     {
-      "url": "https://www.bwstyling.nl/",
-      "bedrijf": "Burggraeve Woonstyling",
-      "evidence": "https://www.bwstyling.nl/phpmyadmin/",
+      "url": "https://www.bosse-elektrotechniek.nl/",
+      "bedrijf": "Bosse Elektrotechniek",
+      "evidence": "https://www.bosse-elektrotechniek.nl/phpmyadmin/",
       "dbOk": true,
       "proofOk": true,
       "status": "verified"
@@ -50,33 +50,17 @@
       "status": "verified"
     },
     {
+      "url": "https://www.bwstyling.nl/",
+      "bedrijf": "Burggraeve Woonstyling",
+      "evidence": "https://www.bwstyling.nl/phpmyadmin/",
+      "dbOk": true,
+      "proofOk": true,
+      "status": "verified"
+    },
+    {
       "url": "https://www.textilia-dordrecht.nl/",
       "bedrijf": "Textilia",
       "evidence": "https://s225.webhostingserver.nl/phpMyAdmin/",
-      "dbOk": true,
-      "proofOk": true,
-      "status": "verified"
-    },
-    {
-      "url": "https://hetinterieur.nl/",
-      "bedrijf": "Het Interieur",
-      "evidence": "https://s229.webhostingserver.nl/phpMyAdmin/",
-      "dbOk": true,
-      "proofOk": true,
-      "status": "verified"
-    },
-    {
-      "url": "https://www.bosse-elektrotechniek.nl/",
-      "bedrijf": "Bosse Elektrotechniek",
-      "evidence": "https://www.bosse-elektrotechniek.nl/phpmyadmin/",
-      "dbOk": true,
-      "proofOk": true,
-      "status": "verified"
-    },
-    {
-      "url": "https://www.tafelboom.nl/",
-      "bedrijf": "Tafelboom",
-      "evidence": "https://tafelboom.nl/phpMyAdmin/",
       "dbOk": true,
       "proofOk": true,
       "status": "verified"
@@ -90,9 +74,17 @@
       "status": "verified"
     },
     {
-      "url": "https://justinroofs.nl/",
-      "bedrijf": "Just-In Roofs",
-      "evidence": "https://justinroofs.nl/phpmyadmin/",
+      "url": "https://www.tafelboom.nl/",
+      "bedrijf": "Tafelboom",
+      "evidence": "https://tafelboom.nl/phpMyAdmin/",
+      "dbOk": true,
+      "proofOk": true,
+      "status": "verified"
+    },
+    {
+      "url": "https://hetinterieur.nl/",
+      "bedrijf": "Het Interieur",
+      "evidence": "https://s229.webhostingserver.nl/phpMyAdmin/",
       "dbOk": true,
       "proofOk": true,
       "status": "verified"
@@ -106,6 +98,14 @@
       "status": "verified"
     },
     {
+      "url": "https://justinroofs.nl/",
+      "bedrijf": "Just-In Roofs",
+      "evidence": "https://justinroofs.nl/phpmyadmin/",
+      "dbOk": true,
+      "proofOk": true,
+      "status": "verified"
+    },
+    {
       "url": "https://rioolservice-pvanadrichem.nl/",
       "bedrijf": "Rioolservice P. van Adrichem",
       "evidence": "https://rioolservice-pvanadrichem.nl/phpMyAdmin/",
@@ -114,18 +114,18 @@
       "status": "verified"
     },
     {
-      "url": "https://www.ejvandermeer.nl/",
-      "bedrijf": "van der Meer Elektrotechniek BV",
-      "evidence": "https://www.ejvandermeer.nl/phpmyadmin/",
-      "dbOk": false,
-      "proofOk": false,
-      "status": "failed"
-    },
-    {
       "url": "https://pannendekkers-amersfoort.nl/",
       "bedrijf": "Brands Dak Onderhoud",
       "evidence": "https://pannendekkers-amersfoort.nl/phpmyadmin/",
       "dbOk": true,
+      "proofOk": true,
+      "status": "verified"
+    },
+    {
+      "url": "https://www.voordeelgordijnen.nl/",
+      "bedrijf": "Voordeelgordijnen",
+      "evidence": "https://www.voordeelgordijnen.nl/.env",
+      "dbOk": false,
       "proofOk": true,
       "status": "verified"
     },
@@ -138,12 +138,12 @@
       "status": "verified"
     },
     {
-      "url": "https://www.voordeelgordijnen.nl/",
-      "bedrijf": "Voordeelgordijnen",
-      "evidence": "https://www.voordeelgordijnen.nl/.env",
+      "url": "https://www.ejvandermeer.nl/",
+      "bedrijf": "van der Meer Elektrotechniek BV",
+      "evidence": "https://www.ejvandermeer.nl/phpmyadmin/",
       "dbOk": false,
-      "proofOk": true,
-      "status": "verified"
+      "proofOk": false,
+      "status": "failed"
     },
     {
       "url": "https://nuoveni.nl/",
