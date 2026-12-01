@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "updatedAt": "2026-12-01T22:59:35.376Z",
+  "updatedAt": "2026-12-01T23:13:33.936Z",
   "agents": {
     "health-monitor": {
       "lastRun": "2026-12-01T12:37:49.066Z",
@@ -10,7 +10,7 @@
       "agentPrompt": "health OK"
     },
     "data-flow": {
-      "lastRun": "2026-12-01T22:56:22.639Z",
+      "lastRun": "2026-12-01T23:13:33.930Z",
       "ok": true,
       "healthy": true,
       "streams": 25,
@@ -61,7 +61,7 @@
       "grokPrompt": "test effectiviteit: score 75/100 — Geen contacten in KPI — stuur 5 WhatsApps via /actie/ en log in /monitor/"
     },
     "verkoop-bewijs": {
-      "lastRun": "2026-12-01T06:47:35.970Z",
+      "lastRun": "2026-12-01T23:13:33.636Z",
       "ok": true,
       "contactenVandaag": 12,
       "metBewijs": 17,
@@ -74,7 +74,7 @@
       ]
     },
     "auto-verify": {
-      "lastRun": "2026-12-01T03:13:09.476Z",
+      "lastRun": "2026-12-01T23:13:33.936Z",
       "ok": true,
       "leakVerified": 29,
       "consentProofOk": 17,
