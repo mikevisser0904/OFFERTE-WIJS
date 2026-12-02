@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:19:51.092Z",
+  "updatedAt": "2026-12-02T21:54:23.776Z",
   "agent": "manager",
   "fase": "verkopen",
   "faseLabel": "Vandaag geld — warm netwerk",
@@ -38,13 +38,13 @@
       "naam": "Data-flow",
       "status": "ok",
       "detail": "25 streams OK · queue 0 pending · 35 lekken",
-      "lastRun": "2026-12-02T13:19:50.130Z"
+      "lastRun": "2026-12-02T21:48:57.088Z"
     },
     {
       "id": "health-monitor",
       "naam": "Health Monitor",
       "status": "ok",
-      "detail": "OK 196ms",
+      "detail": "OK 153ms",
       "lastRun": "2026-12-02T13:19:50.077Z"
     },
     {
@@ -101,7 +101,7 @@
       "naam": "Verkoop-effectiviteit",
       "status": "ok",
       "detail": "Verkoop-effectiviteit 75% · 17 bewijs · 0 contacten deze week",
-      "lastRun": "2026-12-02T04:02:44.300Z"
+      "lastRun": "2026-12-02T13:19:51.201Z"
     },
     {
       "id": "verkoop-bewijs",
@@ -115,7 +115,7 @@
       "naam": "Outbound auto",
       "status": "ok",
       "detail": "Outbound LIVE: 0 verzonden · 0 verwerkt",
-      "lastRun": "2026-12-02T04:02:44.268Z"
+      "lastRun": "2026-12-02T13:19:51.167Z"
     },
     {
       "id": "outreach",
