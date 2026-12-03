@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "updatedAt": "2026-12-03T07:03:16.772Z",
+  "updatedAt": "2026-12-03T08:44:21.444Z",
   "agents": {
     "health-monitor": {
       "lastRun": "2026-12-02T13:19:50.077Z",
@@ -46,7 +46,7 @@
       "mikeActie": "NU: /actie/ — 5 WhatsApps (warm netwerk). Teller 5/5 = dagdoel."
     },
     "outbound-auto": {
-      "lastRun": "2026-12-02T13:19:51.167Z",
+      "lastRun": "2026-12-03T08:44:21.416Z",
       "ok": true,
       "live": true,
       "verzonden": 0,
@@ -54,7 +54,7 @@
       "grokPrompt": "outbound-auto: 0 mails/contacten — check reacties in monitor"
     },
     "verkoop-effectiviteit": {
-      "lastRun": "2026-12-02T13:19:51.201Z",
+      "lastRun": "2026-12-03T08:44:21.444Z",
       "ok": true,
       "totaalScore": 75,
       "agentPrompt": "Verkoop-effectiviteit 75% · 17 bewijs · 0 contacten deze week",
