@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "updatedAt": "2026-12-04T21:03:48.895Z",
+  "updatedAt": "2026-12-04T23:27:54.897Z",
   "agents": {
     "health-monitor": {
       "lastRun": "2026-12-04T19:59:21.347Z",
@@ -40,7 +40,7 @@
       "wachtrijPending": 2
     },
     "manager": {
-      "lastRun": "2026-12-04T19:59:22.601Z",
+      "lastRun": "2026-12-04T23:27:54.896Z",
       "fase": "verkopen",
       "grokPrompt": "Mike moet vandaag geld — /actie/ VandaagGeldPanel, geen VakScan",
       "mikeActie": "NU: /actie/ — 5 WhatsApps (warm netwerk). Teller 5/5 = dagdoel."
@@ -110,7 +110,7 @@
     }
   },
   "manager": {
-    "updatedAt": "2026-12-04T19:59:22.601Z",
+    "updatedAt": "2026-12-04T23:27:54.896Z",
     "agent": "manager",
     "fase": "verkopen",
     "faseLabel": "Vandaag geld — warm netwerk",
@@ -149,13 +149,13 @@
         "naam": "Data-flow",
         "status": "ok",
         "detail": "25 streams OK · queue 0 pending · 35 lekken",
-        "lastRun": "2026-12-04T19:59:21.435Z"
+        "lastRun": "2026-12-04T21:03:48.895Z"
       },
       {
         "id": "health-monitor",
         "naam": "Health Monitor",
         "status": "ok",
-        "detail": "OK 138ms",
+        "detail": "OK 137ms",
         "lastRun": "2026-12-04T19:59:21.347Z"
       },
       {
@@ -212,7 +212,7 @@
         "naam": "Verkoop-effectiviteit",
         "status": "ok",
         "detail": "Verkoop-effectiviteit 75% · 17 bewijs · 0 contacten deze week",
-        "lastRun": "2026-12-04T07:33:57.947Z"
+        "lastRun": "2026-12-04T20:24:50.438Z"
       },
       {
         "id": "verkoop-bewijs",
@@ -226,7 +226,7 @@
         "naam": "Outbound auto",
         "status": "ok",
         "detail": "Outbound LIVE: 0 verzonden · 0 verwerkt",
-        "lastRun": "2026-12-04T07:33:57.923Z"
+        "lastRun": "2026-12-04T20:24:50.412Z"
       },
       {
         "id": "outreach",
