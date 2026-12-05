@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:29:12.257Z",
+  "updatedAt": "2026-12-05T17:32:30.145Z",
   "uitleg": "Passief alleen. Inlogscherm op internet = risico zichtbaar zonder jouw wachtwoord. Geen brute force.",
   "samenvatting": {
     "gecontroleerd": 42,
@@ -422,6 +422,33 @@
       "reden": "Geen bevestigd panel"
     },
     {
+      "url": "https://nuoveni.nl/phpmyadmin/",
+      "bedrijf": "Nuoveni",
+      "plaats": "Voorburg",
+      "klantUrl": "https://nuoveni.nl/",
+      "http": 200,
+      "niveau": "onduidelijk",
+      "reden": "Geen bevestigd panel"
+    },
+    {
+      "url": "https://nuoveni.nl/phpMyAdmin/",
+      "bedrijf": "Nuoveni",
+      "plaats": "Voorburg",
+      "klantUrl": "https://nuoveni.nl/",
+      "http": 200,
+      "niveau": "onduidelijk",
+      "reden": "Geen bevestigd panel"
+    },
+    {
+      "url": "https://nuoveni.nl/phpmyadmin/index.php",
+      "bedrijf": "Nuoveni",
+      "plaats": "Voorburg",
+      "klantUrl": "https://nuoveni.nl/",
+      "http": 200,
+      "niveau": "onduidelijk",
+      "reden": "Geen bevestigd panel"
+    },
+    {
       "url": "https://chargecars.nl/phpMyAdmin/",
       "bedrijf": "ChargeCars",
       "plaats": "Nijkerk",
@@ -429,30 +456,6 @@
       "http": 404,
       "niveau": "geen",
       "reden": "Geen phpMyAdmin (site/404)"
-    },
-    {
-      "url": "https://nuoveni.nl/phpmyadmin/",
-      "bedrijf": "Nuoveni",
-      "plaats": "Voorburg",
-      "klantUrl": "https://nuoveni.nl/",
-      "niveau": "fout",
-      "reden": "TypeError: fetch failed"
-    },
-    {
-      "url": "https://nuoveni.nl/phpMyAdmin/",
-      "bedrijf": "Nuoveni",
-      "plaats": "Voorburg",
-      "klantUrl": "https://nuoveni.nl/",
-      "niveau": "fout",
-      "reden": "TypeError: fetch failed"
-    },
-    {
-      "url": "https://nuoveni.nl/phpmyadmin/index.php",
-      "bedrijf": "Nuoveni",
-      "plaats": "Voorburg",
-      "klantUrl": "https://nuoveni.nl/",
-      "niveau": "fout",
-      "reden": "TypeError: fetch failed"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "updatedAt": "2026-12-05T17:25:02.393Z",
+  "updatedAt": "2026-12-05T17:33:30.334Z",
   "agents": {
     "health-monitor": {
       "lastRun": "2026-12-05T12:45:02.729Z",
@@ -10,7 +10,7 @@
       "agentPrompt": "health OK"
     },
     "data-flow": {
-      "lastRun": "2026-12-05T13:35:36.211Z",
+      "lastRun": "2026-12-05T17:33:30.327Z",
       "ok": true,
       "healthy": true,
       "streams": 25,
@@ -61,7 +61,7 @@
       "grokPrompt": "test effectiviteit: score 75/100 — Geen contacten in KPI — stuur 5 WhatsApps via /actie/ en log in /monitor/"
     },
     "verkoop-bewijs": {
-      "lastRun": "2026-12-05T10:38:19.963Z",
+      "lastRun": "2026-12-05T17:33:30.017Z",
       "ok": true,
       "contactenVandaag": 12,
       "metBewijs": 17,
@@ -74,12 +74,12 @@
       ]
     },
     "auto-verify": {
-      "lastRun": "2026-12-05T08:30:36.087Z",
+      "lastRun": "2026-12-05T17:33:30.334Z",
       "ok": true,
-      "leakVerified": 29,
-      "consentProofOk": 17,
-      "agentPrompt": "29 verified · 17 consent OK · 6 failed recheck",
-      "grokPrompt": "auto-verify: 29 lek(ken) bevestigd — Mike belt met bewijs-URL op /dashboard/"
+      "leakVerified": 31,
+      "consentProofOk": 18,
+      "agentPrompt": "31 verified · 18 consent OK · 4 failed recheck",
+      "grokPrompt": "auto-verify: 31 lek(ken) bevestigd — Mike belt met bewijs-URL op /dashboard/"
     },
     "outreach": {
       "lastRun": "2026-12-05T10:38:19.978Z",

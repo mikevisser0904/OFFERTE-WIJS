@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-05T08:30:36.086Z",
+  "updatedAt": "2026-12-05T17:33:30.333Z",
   "agent": "auto-verify",
   "summary": {
     "leakHits": 35,
-    "leakVerified": 29,
-    "leakFailed": 6,
+    "leakVerified": 31,
+    "leakFailed": 4,
     "consentChecked": 20,
-    "consentProofOk": 17
+    "consentProofOk": 18
   },
   "leakRows": [
     {
@@ -150,8 +150,8 @@
       "bedrijf": "Nuoveni",
       "evidence": "https://nuoveni.nl/phpmyadmin/",
       "dbOk": false,
-      "proofOk": false,
-      "status": "failed"
+      "proofOk": true,
+      "status": "verified"
     },
     {
       "url": "https://www.reinaerde.nl/zorg/remakemeubel",
@@ -270,8 +270,8 @@
       "bedrijf": "Nuoveni",
       "evidence": "https://nuoveni.nl/phpmyadmin/",
       "dbOk": false,
-      "proofOk": false,
-      "status": "failed"
+      "proofOk": true,
+      "status": "verified"
     },
     {
       "url": "https://www.tafelboom.nl",
@@ -354,7 +354,7 @@
     {
       "siteUrl": "https://nuoveni.nl",
       "bedrijf": "Nuoveni",
-      "passiveOk": false,
+      "passiveOk": true,
       "authOk": null
     },
     {
@@ -438,6 +438,6 @@
       "ok": true
     }
   ],
-  "grokPrompt": "auto-verify: 29 lek(ken) bevestigd — Mike belt met bewijs-URL op /dashboard/",
-  "agentPrompt": "29 verified · 17 consent OK · 6 failed recheck"
+  "grokPrompt": "auto-verify: 31 lek(ken) bevestigd — Mike belt met bewijs-URL op /dashboard/",
+  "agentPrompt": "31 verified · 18 consent OK · 4 failed recheck"
 }
