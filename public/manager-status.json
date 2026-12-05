@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:27:54.896Z",
+  "updatedAt": "2026-12-05T00:54:10.987Z",
   "agent": "manager",
   "fase": "verkopen",
   "faseLabel": "Vandaag geld — warm netwerk",
@@ -24,21 +24,21 @@
       "naam": "Optimizer",
       "status": "ok",
       "detail": "Grok-wachtrij 2 · laatste fixes 3",
-      "lastRun": "2026-12-04T19:59:22.490Z"
+      "lastRun": "2026-12-05T00:54:10.686Z"
     },
     {
       "id": "auto-verify",
       "naam": "Auto-verify",
       "status": "ok",
       "detail": "29 verified · 17 consent OK · 6 failed recheck",
-      "lastRun": "2026-12-04T01:32:36.949Z"
+      "lastRun": "2026-12-04T23:34:48.987Z"
     },
     {
       "id": "data-flow",
       "naam": "Data-flow",
       "status": "ok",
       "detail": "25 streams OK · queue 0 pending · 35 lekken",
-      "lastRun": "2026-12-04T21:03:48.895Z"
+      "lastRun": "2026-12-04T23:34:48.980Z"
     },
     {
       "id": "health-monitor",
@@ -108,7 +108,7 @@
       "naam": "Verkoop-bewijs",
       "status": "ok",
       "detail": "12 met live bewijs",
-      "lastRun": "2026-12-04T16:57:11.342Z"
+      "lastRun": "2026-12-04T23:34:48.667Z"
     },
     {
       "id": "outbound-auto",
