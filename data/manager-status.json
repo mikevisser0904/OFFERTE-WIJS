@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:54:10.987Z",
+  "updatedAt": "2026-12-05T02:14:56.758Z",
   "agent": "manager",
   "fase": "verkopen",
   "faseLabel": "Vandaag geld — warm netwerk",
@@ -24,7 +24,7 @@
       "naam": "Optimizer",
       "status": "ok",
       "detail": "Grok-wachtrij 2 · laatste fixes 3",
-      "lastRun": "2026-12-05T00:54:10.686Z"
+      "lastRun": "2026-12-05T02:14:56.460Z"
     },
     {
       "id": "auto-verify",
@@ -38,28 +38,28 @@
       "naam": "Data-flow",
       "status": "ok",
       "detail": "25 streams OK · queue 0 pending · 35 lekken",
-      "lastRun": "2026-12-04T23:34:48.980Z"
+      "lastRun": "2026-12-05T02:14:55.853Z"
     },
     {
       "id": "health-monitor",
       "naam": "Health Monitor",
       "status": "ok",
-      "detail": "OK 137ms",
-      "lastRun": "2026-12-04T19:59:21.347Z"
+      "detail": "OK 152ms",
+      "lastRun": "2026-12-05T02:14:55.816Z"
     },
     {
       "id": "maarten-sync",
       "naam": "Maarten Sync",
       "status": "ok",
       "detail": "maarten-sync OK, geen nieuwe pending",
-      "lastRun": "2026-12-04T19:59:21.905Z"
+      "lastRun": "2026-12-05T02:14:56.173Z"
     },
     {
       "id": "maarten-bouw",
       "naam": "Maarten Bouw",
       "status": "ok",
       "detail": "0 pending",
-      "lastRun": "2026-12-04T19:59:22.046Z"
+      "lastRun": "2026-12-05T02:14:56.200Z"
     },
     {
       "id": "lead-hunter",
